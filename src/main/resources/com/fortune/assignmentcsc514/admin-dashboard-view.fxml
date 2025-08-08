@@ -15,7 +15,7 @@
 
     <!-- Left Accent Panel -->
     <left>
-        <StackPane prefWidth="350" style="-fx-background-color: #1abc9c;">
+        <StackPane prefWidth="500" style="-fx-background-color: #1abc9c;">
             <VBox alignment="CENTER" spacing="20">
                 <FontAwesomeIconView glyphName="DASHBOARD" size="80" fill="white" />
                 <Label text="Admin Dashboard"
@@ -45,7 +45,7 @@
                 <!-- Button Row 1 -->
                 <HBox spacing="20">
                     <Button text="Add Cashier" onAction="#handleAddCashier"
-                            style="-fx-background-color: #2ecc71;
+                            style="-fx-background-color: #1abc9c;
                                    -fx-text-fill: white;
                                    -fx-font-weight: bold;
                                    -fx-font-size: 18px;
@@ -59,7 +59,7 @@
                     </Button>
 
                     <Button text="View Transactions" onAction="#handleViewTransactions"
-                            style="-fx-background-color: #2ecc71;
+                            style="-fx-background-color: #1abc9c;
                                    -fx-text-fill: white;
                                    -fx-font-weight: bold;
                                    -fx-font-size: 18px;
@@ -76,7 +76,7 @@
                 <!-- Button Row 2 -->
                 <HBox spacing="20">
                     <Button text="View Cashier Details" onAction="#handleViewCashierDetails"
-                            style="-fx-background-color: #2ecc71;
+                            style="-fx-background-color: #1abc9c;
                                    -fx-text-fill: white;
                                    -fx-font-weight: bold;
                                    -fx-font-size: 18px;
@@ -90,7 +90,7 @@
                     </Button>
 
                     <Button text="Logout" onAction="#handleLogout"
-                            style="-fx-background-color: #27ae60;
+                            style="-fx-background-color: #d90e0e;
                                    -fx-text-fill: white;
                                    -fx-font-weight: bold;
                                    -fx-font-size: 18px;

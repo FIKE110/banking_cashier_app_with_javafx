@@ -121,6 +121,6 @@ public class TransactionController {
 
     @FXML
     private void handleBack() {
-        Router.goToCashierDashboard();
+        Router.goToAdminDashboard();
     }
 }

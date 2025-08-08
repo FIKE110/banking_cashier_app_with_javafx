@@ -16,7 +16,7 @@
 
     <left>
         <!-- Left Accent Panel -->
-        <StackPane prefWidth="400" style="-fx-background-color: #1abc9c;">
+        <StackPane prefWidth="500" style="-fx-background-color: #1abc9c;">
             <VBox alignment="CENTER" spacing="20">
                 <FontAwesomeIconView glyphName="USER_SECRET" size="80" fill="white" />
                 <Label text="Admin Access"
@@ -30,7 +30,7 @@
     <center>
         <!-- Right Login Form Centered in Full Area -->
         <StackPane>
-            <VBox alignment="CENTER" spacing="25" maxWidth="400" style="-fx-padding: 50;">
+            <VBox alignment="CENTER" spacing="25" maxWidth="500" style="-fx-padding: 50;">
 
                 <!-- Title -->
                 <Label text="Welcome Back"
